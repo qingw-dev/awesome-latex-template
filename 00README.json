@@ -1,0 +1,99 @@
+{
+   "description": "AWorld LaTeX Template - A comprehensive academic paper template based on Ant Group style",
+   "version": "1.0.0",
+   "sources": [
+      {
+         "usage": "toplevel",
+         "filename": "main.tex"
+      },
+      {
+         "usage": "ignore",
+         "filename": "config/antgroup.bst"
+      },
+      {
+         "usage": "ignore",
+         "filename": "figs/data.plist"
+      },
+      {
+         "usage": "ignore",
+         "filename": "figs/preview.jpeg"
+      },
+      {
+         "usage": "ignore",
+         "filename": "logo/data.plist"
+      },
+      {
+         "usage": "ignore",
+         "filename": "logo/en.strings"
+      },
+      {
+         "usage": "ignore",
+         "filename": "logo/es.strings"
+      },
+      {
+         "usage": "ignore",
+         "filename": "logo/fr.strings"
+      },
+      {
+         "usage": "ignore",
+         "filename": "logo/image2.png"
+      },
+      {
+         "usage": "ignore",
+         "filename": "logo/image3.png"
+      },
+      {
+         "usage": "ignore",
+         "filename": "logo/it.strings"
+      },
+      {
+         "usage": "ignore",
+         "filename": "logo/ja.strings"
+      },
+      {
+         "usage": "ignore",
+         "filename": "logo/ko.strings"
+      },
+      {
+         "usage": "ignore",
+         "filename": "logo/logoantgroup.png"
+      },
+      {
+         "usage": "ignore",
+         "filename": "logo/logoantresearch.pdf"
+      },
+      {
+         "usage": "ignore",
+         "filename": "logo/logoantresearch.png"
+      },
+      {
+         "usage": "ignore",
+         "filename": "logo/logoinclusionai.png"
+      },
+      {
+         "usage": "ignore",
+         "filename": "logo/nl.strings"
+      },
+      {
+         "usage": "ignore",
+         "filename": "logo/preview.jpeg"
+      },
+      {
+         "usage": "ignore",
+         "filename": "logo/pt-BR.strings"
+      },
+      {
+         "usage": "ignore",
+         "filename": "logo/ru.strings"
+      },
+      {
+         "usage": "ignore",
+         "filename": "logo/zh-Hans.strings"
+      }
+   ],
+   "version": 2,
+   "texlive_version": 2023,
+   "process": {
+      "compiler": "pdflatex"
+   }
+}

@@ -1,0 +1,71 @@
+% TODO: 修改章节标题为您的引言标题
+\section{Introduction}
+\label{sec:intro}
+
+% TODO: 可选 - 添加引言图片
+% 以下是一个示例图片，展示如何在引言中包含概述图
+% \begin{figure}[!t]
+%   \centering
+%   \includegraphics[width=\textwidth]{figure/your_intro_figure.png}
+%   \caption{\textbf{您的系统/方法概述}. 在此处描述图片内容，解释您的方法或系统的整体架构。}
+%   \label{fig:intro}
+% \end{figure}
+
+% TODO: 在此处编写您的研究背景介绍
+% 以下是一个示例段落结构，注意引用格式的使用
+
+With the rapid development of artificial intelligence, [research area] has become an important research direction. In recent years, [related technologies or methods] have shown great potential in [application domain]~\citep{reference1,reference2}.
+
+However, existing methods still face [specific challenges]. For example, in [specific scenario or benchmark], [current status description], which indicates [problem identification].
+
+% TODO: 引用格式说明 - 请在实际使用时删除这段说明
+% \citep{ref}: 产生括号引用 (Author, Year) 格式，当引用不是句子成分时使用
+% \citet{ref}: 产生文本引用 Author (Year) 格式，当引用是句子成分时使用
+% 判断方法：如果把引用去掉句子仍完整用\citep，否则用\citet
+% \cref{label}: 智能交叉引用，自动识别引用类型并产生 "Figure 1", "Table 2", "Section 3" 等
+% 不要使用 Figure~\ref{fig:label} 或 Table~\ref{tab:label}，应使用 \cref{fig:label}
+
+% TODO: 描述您的研究方向和核心理念
+
+To address these challenges, we propose [Your Method/System Name], which is a [brief description]. Our approach is based on [core concept] and solves [specific problem] through [key technology or strategy].
+
+Our method consists of [number] key components:
+\begin{enumerate}[leftmargin=12pt, nosep]
+  \item \textbf{Component One} - [component description]
+  \item \textbf{Component Two} - [component description]
+  \item \textbf{Component Three} - [component description]
+\end{enumerate}
+
+% TODO: 详细描述面临的挑战
+
+However, achieving this goal faces several key challenges:
+
+\textbf{Challenge One:} [challenge description]. For example, in [specific scenario], [specific problem manifestation].
+
+\textbf{Challenge Two:} [challenge description]. Although there are existing [current solutions], they still have [limitations].
+
+\textbf{Challenge Three:} [challenge description]. These challenges collectively point to a core issue: [core problem summary].
+
+% TODO: 提出您的解决方案
+
+To address these challenges, we propose [Your System/Method Name], which is a [detailed description]. Our solution provides support across several key dimensions:
+
+\begin{enumerate}[leftmargin=12pt, nosep]
+  \item \textbf{Dimension One}: [dimension description]. We provide [specific functionality] that supports [specific capability] (detailed in \cref{sec:methodology}).
+  \item \textbf{Dimension Two}: [dimension description]. Beyond [basic functionality], we also implement [advanced functionality] (\cref{sec:methodology}).
+  \item \textbf{Dimension Three}: [dimension description]. Our system seamlessly integrates with [related systems], thereby [integration effect]. The detailed integration process is discussed in \cref{sec:methodology}.
+\end{enumerate}
+
+Collectively, these features position [Your System] as an ideal platform for achieving [goal].
+
+% TODO: 总结您的主要贡献
+
+Overall, the main contributions of this paper include:
+\begin{itemize}[leftmargin=12pt, nosep]
+  \item \textbf{Contribution One:} We design and implement [System/Method Name], [detailed description of first contribution].
+    % Use \looseness=-1 if you need to adjust line spacing
+
+  \item \textbf{Contribution Two:} We conduct systematic analysis on [benchmark/dataset], demonstrating [important findings]. Our experiments show that [experimental results].
+
+  \item \textbf{Contribution Three:} Based on our method, we successfully [specific content of third contribution]. The results show [performance improvement or other achievements].
+\end{itemize}
